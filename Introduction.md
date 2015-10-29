@@ -17,8 +17,8 @@ Based on SensorRF24 project (https://github.com/rickii/SensorRF24/wiki/What-is-t
 <<image of the overall architecture>>
 
 
-+The Rasperry Pi that runs a lightweight HTTP server to collect data from the sensor nodes, needs to divert its traffic to UNE based server (turing). 
-+To manage these temperature sensor data, database management system will be developed using Postgres. 
++ The Rasperry Pi that runs a lightweight HTTP server to collect data from the sensor nodes, needs to divert its traffic to UNE based server (turing). 
++ To manage these temperature sensor data, database management system will be developed using Postgres. 
 + Front-end web applications will manage the retrieval and manipulation of data along with the option to manage sensor nodes. 
 
 
